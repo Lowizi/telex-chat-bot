@@ -10,6 +10,8 @@ def main():
     os.environ['DJANGO_SETTINGS_MODULE'] = 'telex_backend.settings'
     try:
         from django.core.management import execute_from_command_line
+import utils.transport
+import utils.session
     except ImportError as exc:
         raise ImportError(
             "Couldn't import Django. Are you sure it's installed and "
